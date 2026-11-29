@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T05:41:26+00:00",
+ "updated_at": "2026-11-29T04:49:25+00:00",
  "videos": [
   {
    "platform": "youtube",
@@ -168,9 +168,9 @@
    "category": "how voice actors actually work in Japan",
    "real": 0,
    "ai": 5,
-   "watch_minutes": 77,
-   "avg_view_seconds": 14,
-   "avg_view_percent": 41.2
+   "watch_minutes": 78,
+   "avg_view_seconds": 13,
+   "avg_view_percent": 41.1
   },
   {
    "platform": "youtube",
