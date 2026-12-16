@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T17:47:12+00:00",
+ "updated_at": "2026-12-16T10:41:16+00:00",
  "videos": [
   {
    "platform": "youtube",
@@ -926,8 +926,8 @@
    "real": 6,
    "ai": 1,
    "watch_minutes": 27,
-   "avg_view_seconds": 271,
-   "avg_view_percent": 512.8
+   "avg_view_seconds": 234,
+   "avg_view_percent": 443.1
   },
   {
    "platform": "youtube",
